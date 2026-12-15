@@ -5,7 +5,11 @@
 >
 > We recommend switching to [Hermes Agent](https://hermes-agent.nousresearch.com/) and using its [Kanban functionality](https://hermes-agent.nousresearch.com/docs/user-guide/features/kanban).
 
-[![Ask DeepWiki](https://deepwiki.com/badge.svg)](https://deepwiki.com/existential-birds/amelia)
+<p align="center">
+  <a href="https://github.com/existential-birds/amelia/tags"><img alt="Latest version" src="https://img.shields.io/github/v/tag/existential-birds/amelia?sort=semver&amp;label=Version&amp;color=FFD64D&amp;style=for-the-badge&amp;logo=github&amp;logoColor=FFD64D&amp;labelColor=16132B"></a>
+  <a href="https://github.com/existential-birds/amelia/actions/workflows/ci.yml"><img alt="CI on main" src="https://img.shields.io/github/actions/workflow/status/existential-birds/amelia/ci.yml?branch=main&amp;label=CI&amp;style=for-the-badge&amp;logo=githubactions&amp;logoColor=white&amp;labelColor=16132B"></a>
+  <a href="https://github.com/existential-birds/amelia/blob/main/LICENSE"><img alt="Apache 2.0 license" src="https://img.shields.io/badge/License-Apache_2.0-E39DFD?style=for-the-badge&amp;logo=apache&amp;logoColor=E39DFD&amp;labelColor=16132B"></a>
+</p>
 
 [Amelia](https://en.wikipedia.org/wiki/Amelia_Earhart) is multi-agent orchestration for software development with human-in-the-loop approval gates and end-to-end observability.
 
