@@ -32,3 +32,19 @@
 - Repository runs locally; keep secrets out of code and logs. Use env vars (e.g., `OPENROUTER_API_KEY`) for secrets.
 - Validate driver/tracker inputs at boundaries; avoid writing tokens to logs or files.
 - Treat `data-model.md` and config files as source of truth; update docs when interfaces change.
+
+## Writing tests
+
+Write a test only when it passes every step:
+
+1. **Name the bug.** It must be realistic, hurt a user or operator, and slip past
+   every type, guard and existing test. If you can't name one, don't write the test.
+2. **Take the expected result from the requirement,** never from reading the code.
+3. **Go in through the public entry point** and check what the caller or other
+   system receives. Fake only what we don't control, such as the network or clock.
+4. **Break the exact branch it covers.** The test must fail on its own assertion.
+   Then restore the code and see it pass.
+5. **Refactor-proof it.** A change that keeps behavior must not break the test.
+
+Extend an existing test before adding one. Never add a test to satisfy or pre-empt
+a review comment. For each new test, give the bug and the step 4 failure in the PR.
